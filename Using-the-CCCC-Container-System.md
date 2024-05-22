@@ -1,16 +1,22 @@
 When you are approved for a project, you will be invited to your own CCCC Container System GitHub repository. The email will come from GitHub.
-To access the repository click on the link in the email. You can then clone the repository to your local machine, much like any other GitHub repository.
+To access the repository, click on the link in the email. You can then clone the repository to your local machine, much like any other GitHub repository.
+
+The repository contains all the code needed to build your own analysis code to be used with the CCCC dummy data.
+
+The repository allows you to:
+
+* Modify your environment (add Py or R packages) needed to develop your analysis code
+* Develop your code using Jupyter Data Science Notebooks
+* Save your container and share it with the CCCC group to run on actual data
+
+
+## REPOSITORY OVERVIEW
+Within your repository there are the following files:
+
+**ADD TABLE**
 
 
 
-
-repository contains all the code needed to build your own analysis code to be used with the CCCC dummy data.
-
-By cloning this repo you will be able to
-
-Modify your environment (add Py or R packages) needed to develop your analysis code
-Develop your code using Jupyter Datascience Notebooks
-Save your container and share it with the CCCC group to run on actual data.
 
 
 FIRST TIME RUNNING YOUR container
