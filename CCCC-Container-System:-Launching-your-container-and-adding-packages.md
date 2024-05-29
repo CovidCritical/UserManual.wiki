@@ -15,7 +15,7 @@ In BOTH circumstances you need to:
 
 
 
-# LAUNCHING YOUR CONTAINER
+# Launching your container
 In order to edit and run your code, you will need to launch your container and develop your code within the container environment. All of this will be saved within your container.
 The base environment, the [Jupyter Notebook Data Science Stack](https://quay.io/repository/jupyter/datascience-notebook), comes with large number of built in data science packages used in Python and R. However, you may want to use a specific package in your analysis that does not come standard (*see below*). 
 
@@ -50,7 +50,7 @@ To build your container:
 
 ***
 
-# ADDING PACKAGES TO YOUR ENVIRONMENT
+# Adding packages to your container environment
 You are able to add packages to your environment (much like you would through R Studio or Anaconda) by specifying which package and the version you need installed within the requirements.txt file.
 
 > [!Tip]
