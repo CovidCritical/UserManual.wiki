@@ -13,8 +13,24 @@ The repository allows you to:
 ## REPOSITORY OVERVIEW
 Within your repository there are the following files:
 
+### Project Data
+
+This folder contains all your analytic code, data and outputs. **ALL FILES IN THIS FOLDER MUST BE EDITED VIA YOUR CONTAINER. <ins>DO NOT <\ins> EDIT ANY FILES IN THIS FOLDER VIA VS STUDIO**. Instructions on how to launch your container and edit the code are below.
+
+There are a number of folders and files in the ProjectData folder:
+
+1a. "Code" Folder: This is where you need to store all of your analytic code.
+1b. ""CodeRunOrder.ipynb": this is a Python Notebook that provides the order in which to run all your code files. 
+  **RESEARCHERS**: This is what the data custodians will run in order to run your code on real order. You MUST follow the instructions provided in the notebook to ensure that the order of 
+
+
+
+
+
+
 | Folder>FileName | Edit via VS Studio (Y/N) | Purpose |
 | --------------|-------------|----------------------|
+| ProjectData| N \n All the files in this folder can only be updated via your container|----------------------|
 
 
 
