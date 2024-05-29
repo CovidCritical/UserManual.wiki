@@ -7,8 +7,8 @@ This page describes how to:
 
 In BOTH circumstances you need to:
 1. Ensure that Docker is running.
-  - To do this, open the Docker Desktop application. You will see that Docker is starting.
-  - Once started, you should see the following icon in your task bar (a little ship with an exclamation mark): 
+    - To do this, open the Docker Desktop application. You will see that Docker is starting.
+    - Once started, you should see the following icon in your task bar (a little ship with an exclamation mark): 
 ![image](https://github.com/CovidCritical/UserManual/assets/43591756/75a5c989-a121-44f5-b29b-a63c19f96c9c)
 
 2. Open VS Studio Code and open up the folder linked to your CCCC repository.
