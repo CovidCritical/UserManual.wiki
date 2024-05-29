@@ -19,9 +19,9 @@ This folder contains all your analytic code, data and outputs. **ALL FILES IN TH
 
 There are a number of folders and files in the ProjectData folder:
 
-1. A: "Code" Folder: This is where you need to store all of your analytic code.
+1a. "Code" Folder: This is where you need to store all of your analytic code.
 
-1. B: "CodeRunOrder.ipynb" File: this is a Python Notebook that provides the order in which to run all your code files. This is what the data custodians will run in order to run your code on real data. You MUST follow the instructions provided in the notebook to ensure that your notebooks run in the correct order.
+2. B: "CodeRunOrder.ipynb" File: this is a Python Notebook that provides the order in which to run all your code files. This is what the data custodians will run in order to run your code on real data. You MUST follow the instructions provided in the notebook to ensure that your notebooks run in the correct order.
 
 2. "Input" Folder: This is where you must upload your DUMMY DATA. When uploading your dummy data, **<ins>DO NOT <\ins>** change the name of the dummy data files. Do NOT store any other files in this folder as this folder will not be pushed to GitHub.
 
