@@ -20,8 +20,10 @@ This folder contains all your analytic code, data and outputs. **ALL FILES IN TH
 There are a number of folders and files in the ProjectData folder:
 
 1a. "Code" Folder: This is where you need to store all of your analytic code.
+
 1b. ""CodeRunOrder.ipynb": this is a Python Notebook that provides the order in which to run all your code files. 
-  **RESEARCHERS**: This is what the data custodians will run in order to run your code on real order. You MUST follow the instructions provided in the notebook to ensure that the order of 
+  
+- **RESEARCHERS**: This is what the data custodians will run in order to run your code on real order. You MUST follow the instructions provided in the notebook to ensure that the order of 
 
 
 
