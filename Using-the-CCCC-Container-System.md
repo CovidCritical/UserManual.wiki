@@ -19,17 +19,17 @@ This folder contains all your analytic code, data and outputs. **ALL FILES IN TH
 
 There are a number of folders and files in the ProjectData folder:
 
-1a. "Code" Folder: This is where you need to store all of your analytic code.
+1. A: "Code" Folder: This is where you need to store all of your analytic code.
 
-1b. "CodeRunOrder.ipynb" File: this is a Python Notebook that provides the order in which to run all your code files. This is what the data custodians will run in order to run your code on real data. You MUST follow the instructions provided in the notebook to ensure that your notebooks run in the correct order.
+1. B: "CodeRunOrder.ipynb" File: this is a Python Notebook that provides the order in which to run all your code files. This is what the data custodians will run in order to run your code on real data. You MUST follow the instructions provided in the notebook to ensure that your notebooks run in the correct order.
 
 2. "Input" Folder: This is where you must upload your DUMMY DATA. When uploading your dummy data, **<ins>DO NOT <\ins>** change the name of the dummy data files. Do NOT store any other files in this folder as this folder will not be pushed to GitHub.
 
 3. "Output" Folder: This is where you will store your outputs. It contains two folders, sensitive and non-sensitive:
 
-3a: "Sensitive" Folder: This is where you can store any intermediate files you have been required to create as part of your analysis that would be considered SENSITIVE and not appropriate for public viewing (e.g.: publication, govt reports etc.) Anything in this folder will not be pushed to GitHub.
+3. A: "Sensitive" Folder: This is where you can store any intermediate files you have been required to create as part of your analysis that would be considered SENSITIVE and not appropriate for public viewing (e.g.: publication, govt reports etc.) Anything in this folder will not be pushed to GitHub.
 
-3b. "NonSensitive" Folder: This is where you can store any output files that are appropriate for public viewing (e.g.: publication, govt reports etc.) After running your analysis on real data, everything in this folder will be checked by the data custodian before being released to you.
+3. B: "NonSensitive" Folder: This is where you can store any output files that are appropriate for public viewing (e.g.: publication, govt reports etc.) After running your analysis on real data, everything in this folder will be checked by the data custodian before being released to you.
 
 4. ".dockerignore" File: **<ins>DO NOT <\ins>* edit this file. It prevents sensitive information from being shared.
 
