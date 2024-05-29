@@ -10,7 +10,7 @@ The repository allows you to:
 * Save your container and share it with the CCCC group to run on actual data
 
 
-## REPOSITORY OVERVIEW
+## Overview
 Within your repository there are the following files:
 
 ***
