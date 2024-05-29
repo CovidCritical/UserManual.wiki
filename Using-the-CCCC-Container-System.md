@@ -15,7 +15,7 @@ Within your repository there are the following files:
 
 ### Project Data
 
-This folder contains all your analytic code, data and outputs. **ALL FILES IN THIS FOLDER MUST BE EDITED VIA YOUR CONTAINER. <ins>DO NOT <\ins> EDIT ANY FILES IN THIS FOLDER VIA VS STUDIO**. Instructions on how to launch your container and edit the code are below.
+This folder contains all your analytic code, data and outputs. **ALL FILES IN THIS FOLDER MUST BE EDITED VIA YOUR CONTAINER. <ins>DO NOT<\ins> EDIT ANY FILES IN THIS FOLDER VIA VS STUDIO**. Instructions on how to launch your container and edit the code are below.
 
 There are a number of folders and files in the ProjectData folder:
 
@@ -33,11 +33,11 @@ There are a number of folders and files in the ProjectData folder:
 
 4. ".dockerignore" File: **<ins>DO NOT <\ins>* edit this file. It prevents sensitive information from being shared.
 
-5. "Dockerfile" File: **<ins>DO NOT <\ins>* edit this file. It prevents sensitive information from being shared.
+5. "Dockerfile" File: **<ins>DO NOT<\ins>* edit this file. It prevents sensitive information from being shared.
 
-6. "compose.yml" File: **<ins>DO NOT <\ins>* edit this file. This is the code to build your container.
+6. "compose.yml" File: **<ins>DO NOT<\ins>* edit this file. This is the code to build your container.
 
-7. ".dockerignore" File: **<ins>DO NOT <\ins>* edit this file. This is the code to build your container.
+7. ".dockerignore" File: **<ins>DO NOT<\ins>* edit this file. This is the code to build your container.
 
 8. "requirements.txt" File: This is where you can specify the R and Python packages you need in your container. This is read by the DockerFile and used to build your specific container.
 
