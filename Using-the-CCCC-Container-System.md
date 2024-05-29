@@ -13,8 +13,8 @@ The repository allows you to:
 ## REPOSITORY OVERVIEW
 Within your repository there are the following files:
 
-| 
-
+| Folder>FileName | Edit via VS Studio (Y/N) | Purpose |
+| --------------|-------------|----------------------|
 
 
 
