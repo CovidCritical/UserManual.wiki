@@ -15,31 +15,40 @@ Within your repository there are the following files:
 
 ### Project Data
 
-This folder contains all your analytic code, data and outputs. **ALL FILES IN THIS FOLDER MUST BE EDITED VIA YOUR CONTAINER. <ins>DO NOT<\ins> EDIT ANY FILES IN THIS FOLDER VIA VS STUDIO**. Instructions on how to launch your container and edit the code are below.
+This folder contains all your analytic code, data and outputs. **ALL FILES IN THIS FOLDER MUST BE EDITED VIA YOUR CONTAINER. **<ins>DO NOT** EDIT ANY FILES IN THIS FOLDER VIA VS STUDIO**. Instructions on how to launch your container and edit the code are below.
 
 There are a number of folders and files in the ProjectData folder:
 
-1a. "Code" Folder: This is where you need to store all of your analytic code.
+1. *Code* Folder: This is where you need to store all of your analytic code.
 
-2. B: "CodeRunOrder.ipynb" File: this is a Python Notebook that provides the order in which to run all your code files. This is what the data custodians will run in order to run your code on real data. You MUST follow the instructions provided in the notebook to ensure that your notebooks run in the correct order.
+2. Code > *CodeRunOrder.ipynb* File: this is a Python Notebook that provides the order in which to run all your code files. This is what the data custodians will run in order to run your code on real data. You MUST follow the instructions provided in the notebook to ensure that your notebooks run in the correct order.
 
-2. "Input" Folder: This is where you must upload your DUMMY DATA. When uploading your dummy data, **<ins>DO NOT <\ins>** change the name of the dummy data files. Do NOT store any other files in this folder as this folder will not be pushed to GitHub.
+3. *Input* Folder: This is where you must upload your DUMMY DATA. When uploading your dummy data, **<ins>DO NOT** change the name of the dummy data files. Do NOT store any other files in this folder as this folder will not be pushed to GitHub.
 
-3. "Output" Folder: This is where you will store your outputs. It contains two folders, sensitive and non-sensitive:
+4. *Output* Folder: This is where you will store your outputs. It contains two folders, sensitive and non-sensitive:
 
-3. A: "Sensitive" Folder: This is where you can store any intermediate files you have been required to create as part of your analysis that would be considered SENSITIVE and not appropriate for public viewing (e.g.: publication, govt reports etc.) Anything in this folder will not be pushed to GitHub.
+5. Output > *Sensitive* Folder: This is where you can store any intermediate files you have been required to create as part of your analysis that would be considered SENSITIVE and not appropriate for public viewing (e.g.: publication, govt reports etc.) Anything in this folder will not be pushed to GitHub.
 
-3. B: "NonSensitive" Folder: This is where you can store any output files that are appropriate for public viewing (e.g.: publication, govt reports etc.) After running your analysis on real data, everything in this folder will be checked by the data custodian before being released to you.
+6. *NonSensitive* Folder: This is where you can store any output files that are appropriate for public viewing (e.g.: publication, govt reports etc.) After running your analysis on real data, everything in this folder will be checked by the data custodian before being released to you.
 
-4. ".dockerignore" File: **<ins>DO NOT <\ins>* edit this file. It prevents sensitive information from being shared.
+## **requirements.txt** File
+**<ins>DO NOT** change the name of this file.
+This is where you can specify the R and Python packages you need in your container. This file is read by the DockerFile and used to build your specific container.
+Instructions on how to add packages to your container are below.
 
-5. "Dockerfile" File: **<ins>DO NOT<\ins>* edit this file. It prevents sensitive information from being shared.
 
-6. "compose.yml" File: **<ins>DO NOT<\ins>* edit this file. This is the code to build your container.
+## Other files outside the Project Data folder
+You will see the following files:
+- .dockerignore
 
-7. ".dockerignore" File: **<ins>DO NOT<\ins>* edit this file. This is the code to build your container.
+- .gitigniore
 
-8. "requirements.txt" File: This is where you can specify the R and Python packages you need in your container. This is read by the DockerFile and used to build your specific container.
+- Dockerfile
+
+- compose.yml
+
+**<ins>DO NOT** edit or delete these files. These files are used to build your container and to prevent sensitive information from being shared.
+
 
 
 
