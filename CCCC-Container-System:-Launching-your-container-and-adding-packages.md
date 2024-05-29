@@ -46,7 +46,6 @@ To build your container:
 > [!Note]
 > It is worth nothing that every time you **build** a container (i.e.: initial build and/or build after adding new packages) it might take some time. After the initial build, you will be able to quickly launch the container as it has already been built!
 
-**_==VIDEO_**
 
 ***
 
@@ -84,3 +83,11 @@ Now that you have specified the packages you need, you will now need to rebuild 
 
 >[!NOTE]
 > The container build may throw up an error due to package incompatibilities with built in packages. You will need to problem shoot much like you would on local environments (e.g. in R Studio or Anaconda). Unfortunately, we are unable to offer support to do this.
+
+
+
+***
+
+# How to Video
+
+**_==VIDEO_**
